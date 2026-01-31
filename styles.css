@@ -1,0 +1,365 @@
+body {
+    background-color:darkcyan ;
+}
+
+h1 {
+    visibility: hidden;
+    font-family: Calibri;
+    color: black;
+    user-select: none;
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+    top: 50%;
+}
+
+#pont {
+    visibility: hidden;
+    pointer-events: none;
+    width: 20px;
+    height: 20px;
+    background-color: red;
+    border-radius: 50%;
+    position: absolute;
+    cursor: grab;
+}
+
+#jumpscare {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    object-fit: cover;
+    display: none;
+    z-index: 9999;
+    background: #000000;
+}
+
+#startButton {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    padding: 10px 20px;
+    font-size: 60px;
+    background-color: lightgreen;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#információk {
+    position: absolute;
+    background-color: lightgray;
+    top: 76%;
+    left: 50%;
+    border-radius: 10px;
+    opacity: 0.8;
+    transform: translate(-50%, -50%);
+    width: 730px;
+    height: 350px;
+    padding: 10px;
+    box-sizing: border-box;
+}
+
+#nagyblah {
+    text-align: center;
+    position: absolute;
+    top: -3%;
+    font-size: 38px;
+}
+
+.kicsiblah {
+    text-align: left;
+    position: absolute;
+    top: 11%;
+    font-size: 32px;
+    font-family: Calibri;
+}
+
+#levelmutato {
+    position: absolute;
+    top: -6%;
+    font-size: 50px;
+    color: white;
+    border: 3px solid black;
+    font-family: Calibri;
+}
+
+.akadaly {
+    position: absolute;
+    background-color: #000000;
+}
+
+.akadalyokLv3 #jumpscareTrigger {
+    visibility: hidden;
+    left: 1050px;
+    top: 150px;
+    width: 20px;
+    height: 20px;
+    background-color: red;
+}
+
+.akadalyokLv1 #elso {
+    anchor-scope: left bottom;
+    left: 190px;
+    bottom: 170px;
+    width: 79%;
+    height: 20px;
+}
+
+.akadalyokLv1 #masodik {
+    anchor-scope: left bottom;
+    left: 190px;
+    top: 300px;
+    width: 79%;
+    height: 20px;
+}
+
+.akadalyokLv1 #harmadik {
+    left: 300px;
+    top: 310px;
+    width: 20px;
+    height: 150px;
+}
+
+.akadalyokLv1 #negyedik {
+    right: 60%;
+    bottom: 180px;
+    width: 20px;
+    height: 310px;
+}
+
+.akadalyokLv1 #otodik {
+    left: 1480px;
+    width: 20px;
+    height: 220px;
+    top: 33%;
+}
+
+.akadalyokLv1 #hatodik {
+    left: 1140px;
+    bottom: 300px;
+    width: 20px;
+    height: 150px;
+}
+
+.akadalyokLv1 #hetedik {
+    left: 1649px;
+    top: 320px;
+    width: 20px;
+    height:450px;
+}
+
+.akadalyokLv1 #cel {
+    right: 223px;
+    top: 33%;
+    width: 149px;
+    height: 120px;
+    background-color: gold;
+}
+
+.akadalyokLv2 #elso {
+    left: 720px;
+    bottom: 140px;
+    width: 20px;
+    height: 300px;
+}
+
+.akadalyokLv2 #masodik {
+    left: 740px;
+    bottom: 140px;
+    width: 399px;
+    height: 20px;
+}
+
+.akadalyokLv2 #harmadik {
+    rotate: 90deg;
+    left: 870px;
+    bottom: 280px;
+    width: 20px;
+    height: 300px;
+}
+
+.akadalyokLv2 #otodik {
+    left: 1125px;
+    bottom: 140px;
+    width: 20px;
+    height: 500px;
+}
+
+.akadalyokLv2 #hatodik {
+    left: 600px;
+    top: 300px;
+    width: 850px;
+    height: 20px;
+}
+
+.akadalyokLv2 #hetedik {
+    left: 600px;
+    bottom: 60px;
+    width: 20px;
+    height: 580px;
+}
+
+.akadalyokLv2 #nyolcadik {
+    left: 600px;
+    bottom: 50px;
+    width: 850px;
+    height: 20px;
+}
+
+.akadalyokLv2 #kilencedik {
+    right: 422px;
+    bottom: 60px;
+    width: 20px;
+    height: 580px;
+}
+
+.akadalyokLv2 #tizedik {
+    rotate: 23deg;
+    width: 100px;
+	height: 50px;
+	transform: skew(20deg);
+	background: #555;
+    right: 510px;
+    bottom: 290px;
+}
+
+.akadalyokLv2 #tizenketto {
+    font-size: 64px;
+    width: fit-content;
+    user-select: none;
+    background-color: transparent;
+    bottom: 210px;
+    left: 890px;
+}
+.akadalyokLv2 #cel {
+    right: 500px;
+    top: 33%;
+    width: 149px;
+    height: 120px;
+    background-color: gold;
+}
+
+.akadalyokLv3 #elso {
+    left: 55px;
+    top: 0;
+    width: 20px;
+    height: 90%;
+}
+
+.akadalyokLv3 #masodik {
+    left: 200px;
+    top: 50px;
+    width: 20px;
+    height: 896px;
+}
+
+.akadalyokLv3 #harmadik {
+    left: 360px;
+    top: 0;
+    width: 20px;
+    height: 90%;
+}
+
+.akadalyokLv3 #negyedik {
+    left: 520px;
+    top: 50px;
+    width: 20px;
+    height: 896px;
+}
+
+.akadalyokLv3 #otodik {
+    left: 680px;
+    top: 0;
+    width: 20px;
+    height: 90%;
+}
+
+.akadalyokLv3 #hatodik {
+    left: 840px;
+    top: 50px;
+    width: 20px;
+    height: 896px;
+}
+
+.akadalyokLv3 #hetedik {
+    left: 850px;
+    top: 50px;
+    width: 400px;
+    height: 20px;
+}
+
+.akadalyokLv3 #nyolcadik {
+    left : 1000px;
+    top : 30px;
+    width : 20px;
+    height : 60px;
+}
+
+.akadalyokLv3 #kilencedik {
+    left: 1100px;
+    top: 0;
+    width: 20px;
+    height: 20px;
+}
+
+.akadalyokLv3 #tizedik {
+    left: 1200px;
+    top: 30px;
+    width: 20px;
+    height: 60px;
+}
+
+.akadalyokLv3 #tizenegyedik {
+    left: 1300px;
+    top: 0;
+    width: 20px;
+    height: 150px;
+}
+
+.akadalyokLv3 #tizenketto {
+    left: 900px;
+    top: 130px;
+    width: 400px;
+    height: 20px;
+}
+
+.akadalyokLv3 #tizenharmadik {
+    left: 1100px;
+    top: 100px;
+    width: 20px;
+    height: 30px;
+}
+
+.akadalyokLv3 #tizennegyedik {
+    left: 851px;
+    top: 179px;
+    width: 410px;
+    height: 20px;
+}
+
+.akadalyokLv3 #tizenotodik {
+    left: 899px;
+    top: 230px;
+    width: 420px;
+    height: 20px;
+}
+
+.akadalyokLv3 #tizenhatodik {
+    left: 1300px;
+    top: 130px;
+    width: 20px;
+    height: 150px;
+}
+
+.akadalyokLv3 #cel {
+    left: 860px;
+    top: 260px;
+    width: 30px;
+    height: 30px;
+    background-color: gold;
+}
